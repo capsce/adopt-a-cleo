@@ -3,9 +3,13 @@ A little offline companion for your own device, from the Cleo Gris virtual ateli
 
 This standalone project is separate from Cleo Gris's public artist studio and physical canvas editions. Each adoption has private local progress and personal artwork. She paints, looks around, walks, reads, drinks coffee, eats and rests. No AI cloud service, account, subscription, payment, website credentials or commercial gallery connection is included.
 
+## Downloads
+
+[Download v0.1.0-beta.1 (Windows, Linux, Android and complete source)](https://github.com/capsce/adopt-a-cleo/releases/tag/v0.1.0-beta.1). For the full source use the specifically named [Adopt-a-Cleo-Source ZIP](https://github.com/capsce/adopt-a-cleo/releases/download/v0.1.0-beta.1/Adopt-a-Cleo-Source-v0.1.0-beta.1.zip), not the automatically generated GitHub documentation snapshot. The [checksum list](https://github.com/capsce/adopt-a-cleo/releases/download/v0.1.0-beta.1/SHA256SUMS.txt) verifies each released file.
+
 ## Current release status
 
-Desktop is experimental development software, not a production-ready application. The exported Linux x86-64 executable passed automated/headless runtime tests, and the Windows x64 export has passed file-format checks. Native graphical validation of transparency, click-through, cursor, focus and tray remains pending on both. Windows is unsigned; do not disable OS or workplace security controls to launch it. Android is separate and only listed when its APK has been explicitly built and validated.
+Desktop is experimental development software, not a production-ready application. The exported Linux x86-64 executable passed automated/headless runtime tests, and the Windows x64 export has passed file-format checks. Native graphical validation of transparency, click-through, cursor, focus and tray remains pending on both. Windows is unsigned; do not disable OS or workplace security controls to launch it. Android is a separate signed preview APK; its build and signature are verified, but real-device installation and graphical validation are pending.
 
 ## Desktop build
 
@@ -30,5 +34,5 @@ Official project details: https://cleogris.com/adopt/
 The independent Android app runs on Android 8/API26 or later. The APK is signed
 and its build and asset inventory are verified, but not tested on a physical phone.
 It supports a separately authorized bounded floating companion and local drawing
-in the regular app. See [Android installation and build instructions](android/README-ANDROID.md).
+in the regular app. See `android/README-ANDROID.md` within the complete source ZIP for installation/build instructions.
 Private signing material and the Android SDK are intentionally excluded.
