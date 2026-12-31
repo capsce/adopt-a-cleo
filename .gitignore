@@ -1,0 +1,23 @@
+# Development and locally generated personal data
+.godot/
+.gradle/
+build/
+local.properties
+*.iml
+*.keystore
+*.jks
+*.apk
+*.aab
+*.exe
+*.x86_64
+*.pck
+*.log
+Cleo Home/
+in-use.lock/
+release/
+.env
+.env.*
+out/
+.private-signing/
+sdk/
+sdk-downloads/
